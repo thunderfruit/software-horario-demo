@@ -44,7 +44,7 @@ Sistema de horarios docentes de la Escuela de Informática de la Universidad Nac
 6. Abre http://localhost:8000/
 
 Si ya tenías la base creada, aplica solo las migraciones nuevas en orden, por ejemplo:
-`psql -d horarios -f database/migrations/006_section_campus.sql`. Las migraciones van de `001` a `006`; `schema.sql` ya las incluye.
+`psql -d horarios -f database/migrations/006_section_campus.sql`. Las migraciones van de `001` a `008`; `schema.sql` ya las incluye.
 
 ### Con XAMPP
 
