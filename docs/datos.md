@@ -34,7 +34,7 @@ Facultades, las cuatro sedes, escuelas y departamentos de la UNT; grados, modali
 
 ## Origen de los datos
 
-Los docentes del seed provienen de fuentes no oficiales (una lista previa y hojas de asistencia del departamento). No traen grado académico ni documento, y a los contratados (B1/B2) les falta la dedicación. Los salones tienen una capacidad provisional de 40. Todas las escuelas están en la sede Trujillo en el seed.
+Los docentes del seed son ficticios (datos de ejemplo). No traen grado académico ni documento, y a los contratados (B1/B2) les falta la dedicación. Los salones tienen una capacidad provisional de 40. Todas las escuelas están en la sede Trujillo en el seed.
 
 ## Migraciones
 

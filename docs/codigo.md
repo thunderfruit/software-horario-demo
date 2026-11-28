@@ -42,7 +42,6 @@ Cómo fluye una petición: la página (`frontend/*.php`) carga `layout.php`, que
 | `grid.php` | `renderGrid()` dibuja la grilla semanal de lunes a sábado, una fila por hora. |
 | `styles.css` | Estilos de todo el sitio (modo claro y oscuro, impresión). |
 | `dashboard.css`, `dashboard.js` | Estilos y script del dashboard: calendario, arrastrar, estirar y teclado. Cada cambio se envía a `admin/api.php`; si el servidor lo rechaza, el bloque vuelve a su sitio. |
-| `img/` | Escudo, logo y favicon. |
 
 ### admin/ (solo Administrador)
 
