@@ -2,6 +2,8 @@
 
 Sistema de horarios docentes de la Escuela de Informática de la Universidad Nacional de Trujillo, para las sedes Trujillo y Valle Jequetepeque (PHP + PostgreSQL). Las demás escuelas existen en la base pero no aparecen en la interfaz.
 
+**Estado:** proyecto del curso de Ingeniería de Software II; copia de demostración con docentes ficticios.
+
 ## Estructura
 
 - `backend/`: conexión, sesión y lógica sobre la base de datos.
@@ -107,3 +109,7 @@ La primera prueba la lógica; la segunda levanta el servidor, ingresa como admin
 ## Marca
 
 Esta copia no incluye el escudo ni el logo de la UNT (marca protegida). Los datos de docentes son ficticios.
+
+## Licencia
+
+[MIT](LICENSE).
